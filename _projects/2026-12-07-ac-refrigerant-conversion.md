@@ -9,11 +9,15 @@ featured: true
 hide_project_hero: true
 ---
 
+[Download the original PDF]({{ '/assets/thermo-final-project.pdf' | relative_url }})
+
+## Typed Out Version
+
 I compared R-134a and R-1234yf at the same cooling capacity and temperatures.
 
 **Given:** 6.50 kW cooling, 5 °C evaporator, 50 °C condenser, and 75% compressor efficiency.
 
-## A. Operating pressures
+### A. Operating pressures
 
 I used the R-1234yf saturation table to find both pressures.
 
@@ -22,7 +26,7 @@ I used the R-1234yf saturation table to find both pressures.
 - Pressure ratio = P₂ / P₁ = 13.023 / 3.73075 = **3.491**
 - Change from R-134a = [(3.491 − 3.64) / 3.64] × 100 = **−4.1%**
 
-## B. Thermodynamic states
+### B. Thermodynamic states
 
 **State 1 – Compressor inlet, saturated vapor at 5 °C**
 
@@ -61,7 +65,7 @@ I used the R-1234yf saturation table to find both pressures.
 | 3 | 13.023 | 50 | Saturated liquid | 269.85 | — | — | 0 |
 | 4 | 3.73075 | 5 | Liquid–vapor mixture | 269.85 | — | — | 0.3959 |
 
-## C. R-1234yf performance
+### C. R-1234yf performance
 
 - **Refrigeration effect:** qₑ = h₁ − h₄ = 366.52 − 269.85 = **96.67 kJ/kg**.
 - **Mass flow rate:** mass flow = cooling capacity / qₑ = 6.50 / 96.67 = **0.06724 kg/s**.
@@ -70,7 +74,7 @@ I used the R-1234yf saturation table to find both pressures.
 - **Condenser heat rejection:** Q̇_c = cooling capacity + Ẇ_c = 6.50 + 1.9784 ≈ **8.478 kW**.
 - **Compressor inlet volume flow:** inlet volume flow = mass flowv₁ = (6.50 / 96.67)(0.048235) = **0.003243 m³/s**, or **11.676 m³/h**.
 
-## D. Refrigerant comparison
+### D. Refrigerant comparison
 
 Percent change = [(R-1234yf value − R-134a value) / R-134a value] × 100.
 
