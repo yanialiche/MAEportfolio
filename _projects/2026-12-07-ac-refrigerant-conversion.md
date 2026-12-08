@@ -9,49 +9,49 @@ featured: true
 hide_project_hero: true
 ---
 
-This analysis evaluates how replacing R-134a with R-1234yf affects system performance at the same cooling capacity and evaporator and condenser temperatures.
+I compared R-134a and R-1234yf at the same cooling capacity and temperatures.
 
-**Given:** Q̇ₑ = 6.50 kW, Tₑ = 5 °C, T<sub>c</sub> = 50 °C, η<sub>c</sub> = 0.75.
+**Given:** 6.50 kW cooling, 5 °C evaporator, 50 °C condenser, and 75% compressor efficiency.
 
 ## A. Operating pressures
 
-From the R-1234yf saturation temperature table:
+I used the R-1234yf saturation table to find both pressures.
 
-- P₁ = P₄ = P<sub>sat</sub>(5 °C) = **3.73075 bar absolute**
-- P₂ = P₃ = P<sub>sat</sub>(50 °C) = **13.023 bar absolute**
+- P₁ = P₄ = Psat(5 °C) = **3.73075 bar absolute**
+- P₂ = P₃ = Psat(50 °C) = **13.023 bar absolute**
 - Pressure ratio = P₂ / P₁ = 13.023 / 3.73075 = **3.491**
 - Change from R-134a = [(3.491 − 3.64) / 3.64] × 100 = **−4.1%**
 
 ## B. Thermodynamic states
 
-**State 1 — Compressor inlet, saturated vapor at 5 °C**
+**State 1 – Compressor inlet, saturated vapor at 5 °C**
 
-- h₁ = h<sub>g</sub>(5 °C) = **366.52 kJ/kg**
-- s₁ = s<sub>g</sub>(5 °C) = **1.5987 kJ/(kg·K)**
-- v₁ = v<sub>g</sub>(5 °C) = **0.048235 m³/kg**
+- h₁ = hg(5 °C) = **366.52 kJ/kg**
+- s₁ = sg(5 °C) = **1.5987 kJ/(kg·K)**
+- v₁ = vg(5 °C) = **0.048235 m³/kg**
 
-**State 3 — Condenser outlet, saturated liquid at 50 °C**
+**State 3 – Condenser outlet, saturated liquid at 50 °C**
 
-- h₃ = h<sub>f</sub>(50 °C) = **269.85 kJ/kg**
+- h₃ = hf(50 °C) = **269.85 kJ/kg**
 
-**State 4 — Expansion valve outlet**
+**State 4 – Expansion valve outlet**
 
-- The valve is isenthalpic, so h₄ = h₃ = **269.85 kJ/kg**.
-- At 5 °C, h<sub>f</sub> = 206.51 kJ/kg and h<sub>g</sub> = 366.52 kJ/kg. Since h<sub>f</sub> < h₄ < h<sub>g</sub>, the outlet is a liquid–vapor mixture.
-- x₄ = (h₄ − h<sub>f</sub>) / (h<sub>g</sub> − h<sub>f</sub>) = (269.85 − 206.51) / (366.52 − 206.51) ≈ **0.3959**, or **39.6% vapor by mass**.
+- Enthalpy stays the same through the valve, so h₄ = h₃ = **269.85 kJ/kg**.
+- At 5 °C, hf = 206.51 kJ/kg and hg = 366.52 kJ/kg. h₄ falls between those values, so the outlet is a liquid–vapor mixture.
+- x₄ = (h₄ − hf) / (hg − hf) = (269.85 − 206.51) / (366.52 − 206.51) ≈ **0.3959**, or **39.6% vapor by mass**.
 
-**State 2s — Isentropic compressor outlet**
+**State 2s – Isentropic compressor outlet**
 
-- s<sub>2s</sub> = s₁ = 1.5987 kJ/(kg·K) and P<sub>2s</sub> = P₂ = 13.023 bar absolute.
-- At 50 °C, s<sub>f</sub> = 1.2312 and s<sub>g</sub> = 1.6092 kJ/(kg·K). Since 1.2312 < 1.5987 < 1.6092, the state is a liquid–vapor mixture.
-- x<sub>2s</sub> = (s<sub>2s</sub> − s<sub>f</sub>) / (s<sub>g</sub> − s<sub>f</sub>) = (1.5987 − 1.2312) / (1.6092 − 1.2312) = **0.9722**.
-- h<sub>2s</sub> = h<sub>f</sub> + x<sub>2s</sub>(h<sub>g</sub> − h<sub>f</sub>) = 269.85 + 0.9722(391.98 − 269.85) = **388.59 kJ/kg**.
+- s2s = s₁ = 1.5987 kJ/(kg·K) and P2s = P₂ = 13.023 bar absolute.
+- At 50 °C, sf = 1.2312 and sg = 1.6092 kJ/(kg·K). Since 1.2312 < 1.5987 < 1.6092, the state is a liquid–vapor mixture.
+- x2s = (s2s − sf) / (sg − sf) = (1.5987 − 1.2312) / (1.6092 − 1.2312) = **0.9722**.
+- h2s = hf + x2s(hg − hf) = 269.85 + 0.9722(391.98 − 269.85) = **388.59 kJ/kg**.
 
-**State 2 — Actual compressor outlet**
+**State 2 – Actual compressor outlet**
 
-- η<sub>c</sub> = (h<sub>2s</sub> − h₁) / (h₂ − h₁).
-- h₂ = h₁ + (h<sub>2s</sub> − h₁) / η<sub>c</sub> = 366.52 + (388.59 − 366.52) / 0.75 = **395.94 kJ/kg**.
-- At the condenser pressure, h₂ > h<sub>g</sub> = 391.98 kJ/kg, so the outlet is superheated vapor.
+- ηc = (h2s − h₁) / (h₂ − h₁).
+- h₂ = h₁ + (h2s − h₁) / ηc = 366.52 + (388.5875 − 366.52) / 0.75 ≈ **395.94 kJ/kg**.
+- At the condenser pressure, h₂ > hg = 391.98 kJ/kg, so the outlet is superheated vapor.
 
 | State | Pressure (bar abs) | Temperature (°C) | Phase | h (kJ/kg) | s (kJ/(kg·K)) | v (m³/kg) | Quality |
 |---|---:|---:|---|---:|---:|---:|---:|
@@ -64,11 +64,11 @@ From the R-1234yf saturation temperature table:
 ## C. R-1234yf performance
 
 - **Refrigeration effect:** qₑ = h₁ − h₄ = 366.52 − 269.85 = **96.67 kJ/kg**.
-- **Mass flow rate:** ṁ = Q̇ₑ / qₑ = 6.50 / 96.67 = **0.06724 kg/s**.
-- **Compressor power:** Ẇ<sub>c</sub> = ṁ(h₂ − h₁) = (6.50 / 96.67)(395.94 − 366.52) ≈ **1.978 kW**.
-- **Cooling COP:** COP<sub>R</sub> = Q̇ₑ / Ẇ<sub>c</sub> = 6.50 / 1.9784 ≈ **3.285**.
-- **Condenser heat rejection:** Q̇<sub>c</sub> = Q̇ₑ + Ẇ<sub>c</sub> = 6.50 + 1.9784 ≈ **8.478 kW**.
-- **Compressor inlet volume flow:** V̇₁ = ṁv₁ = (6.50 / 96.67)(0.048235) = **0.003243 m³/s**, or **11.676 m³/h**.
+- **Mass flow rate:** mass flow = cooling capacity / qₑ = 6.50 / 96.67 = **0.06724 kg/s**.
+- **Compressor power:** Ẇ_c = mass flow(h₂ − h₁) = (6.50 / 96.67)(395.94 − 366.52) ≈ **1.978 kW**.
+- **Cooling COP:** COPR = cooling capacity / Ẇ_c = 6.50 / 1.9784 ≈ **3.285**.
+- **Condenser heat rejection:** Q̇_c = cooling capacity + Ẇ_c = 6.50 + 1.9784 ≈ **8.478 kW**.
+- **Compressor inlet volume flow:** inlet volume flow = mass flowv₁ = (6.50 / 96.67)(0.048235) = **0.003243 m³/s**, or **11.676 m³/h**.
 
 ## D. Refrigerant comparison
 
@@ -76,7 +76,7 @@ Percent change = [(R-1234yf value − R-134a value) / R-134a value] × 100.
 
 1. **Required mass flow rate:** [(0.06724 − 0.05031) / 0.05031] × 100 = **+33.7%**.
 2. **Compressor inlet volume flow:** [(11.676 − 10.19) / 10.19] × 100 = **+14.6%**.
-3. **Required compressor displacement:** V<sub>d,yf</sub> / V<sub>d,134a</sub> = 11.676 / 10.19 = **1.146**, or a **14.6% increase** at the same speed and volumetric efficiency.
+3. **Required compressor displacement:** Vd,yf / Vd,134a = 11.676 / 10.19 = **1.146**, or a **14.6% increase** at the same speed and volumetric efficiency.
 4. **Compressor power:** [(1.978 − 1.79) / 1.79] × 100 = **+10.5%**.
 5. **Cooling COP:** [(3.285 − 3.63) / 3.63] × 100 = **−9.5%**.
 6. **Condenser heat rejection:** [(8.478 − 8.29) / 8.29] × 100 = **+2.3%**.
@@ -99,4 +99,4 @@ Percent change = [(R-1234yf value − R-134a value) / R-134a value] × 100.
 | Condenser heat rejection | kW | 8.29 | 8.478 | +2.3% |
 | Compressor inlet volume flow | m³/h | 10.19 | 11.676 | +14.6% |
 
-[Download the original PDF]({{ '/assets/thermo-final-project.pdf' | relative_url }})
+[Download the original PDF]({{ '/assets/thermo-final-project.pdf' | relativeurl }})
