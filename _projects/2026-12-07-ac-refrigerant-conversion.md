@@ -83,7 +83,7 @@ Percent change = [(R-1234yf value − R-134a value) / R-134a value] × 100.
 7. **Operating pressures**
    - Evaporator: 3.73075 − 3.626 = **+0.10475 bar**. Percent change = (0.10475 / 3.626) × 100 = **+2.89%**.
    - Condenser: 13.023 − 13.189 = **−0.166 bar**. Percent change = (−0.166 / 13.189) × 100 = **−1.26%**.
-8. **Compressor and expansion valve:** R-1234yf absorbs less heat per kilogram, so maintaining the same cooling capacity requires 33.7% more mass flow. Compressor inlet volume flow is 14.6% higher, requiring greater displacement at the same speed and volumetric efficiency. The expansion valve may need resizing or adjustment to accommodate the higher flow and the different refrigerant properties and operating pressures.
+8. **Compressor and expansion valve:** R-1234yf takes in less heat per kilogram so maintaining the same cooling capacity calls for 33.7% more mass flow. Its compressor inlet volume flow is also 14.6% higher thus requiring greater compressor displacement if speed and volumetric efficiency remain constant. The expansion valve might even need resizing or adjustment to get around the higher mass flow and different refrigerant properties and pressures.
 
 | Quantity | Unit | R-134a | R-1234yf | Change |
 |---|---|---:|---:|---:|
