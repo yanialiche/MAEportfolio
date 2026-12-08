@@ -1,10 +1,12 @@
 ---
-title: "Automobile Air Conditioning"
-description: "R-134a to R-1234yf conversion"
+layout: project
+title: Automobile Air Conditioning
+description: R-134a to R-1234yf conversion
 technologies: [Thermodynamics, Refrigeration]
 image: /assets/images/thermo/page-1.png
-imagealt: "First page of the automotive air conditioning calculations"
+imagealt: First page of the automotive air conditioning calculations
 featured: true
+hide_project_hero: true
 ---
 
 ![Calculation page 1]({{ '/assets/images/thermo/page-1.png' | relative_url }})

@@ -5,6 +5,6 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I'm a mechanical engineering student at Cornell University, originally from the Kansas City metro area. Outside engineering, I enjoy playing soccer, trying new foods, swimming, and gaming.
+
+[Personal portfolio](https://yanialiche.github.io/) · [LinkedIn](https://www.linkedin.com/in/yanialiche) · [Email](mailto:ya289@cornell.edu)
