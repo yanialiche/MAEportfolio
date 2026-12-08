@@ -1,4 +1,5 @@
 ---
+permalink: /projects/AutomobilAirConditioningConvrsion/
 layout: project
 title: Automobile Air Conditioning
 description: R-134a to R-1234yf conversion
